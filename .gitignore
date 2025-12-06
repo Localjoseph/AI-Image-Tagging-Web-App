@@ -1,0 +1,11 @@
+﻿dataset/
+runs/
+*.pt
+*.pth
+*.onnx
+*.weights
+*.zip
+*.tar
+*.tar.gz
+venv/
+__pycache__/
